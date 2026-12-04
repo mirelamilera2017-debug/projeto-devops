@@ -1,0 +1,56 @@
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.577921908Z level=info msg=starting module=*anonimpl.AnonDeviceService
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.593176151Z level=info msg=starting module=*pluginexternal.Service
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.593230247Z level=info msg=starting module=*appregistry.Service
+grafana-1  | logger=app-registry t=2026-12-04T09:37:14.593245261Z level=info msg="app registry initialized"
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.593292951Z level=info msg=starting module=*updatemanager.PluginsService
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.596238794Z level=info msg=starting module=*dualwrite.ZanzanaReconciler
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.596299239Z level=info msg=starting module=*dynamic.KeyRetriever
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.596417702Z level=info msg=starting module=*service.DashboardUpdater
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.596512652Z level=info msg=starting module=*metric.Service
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.596775687Z level=info msg=starting module=*cleanup.CleanUpService
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.600100466Z level=info msg=starting module=*rendering.RenderingService
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.601471479Z level=info msg=starting module=*ssosettingsimpl.Service
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.601478456Z level=info msg=starting module=*store.standardStorageService
+grafana-1  | logger=grafanaStorageLogger t=2026-12-04T09:37:14.606408943Z level=info msg="Storage starting"
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.602190142Z level=info msg=starting module=*api.HTTPServer
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.602178389Z level=info msg=starting module=*service.UsageStats
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.602194882Z level=info msg=starting module=*updatemanager.GrafanaService
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.602200206Z level=info msg=starting module=*garbagecollectionworker.Worker
+grafana-1  | logger=backgroundsvcs.managerAdapter t=2026-12-04T09:37:14.607486792Z level=info msg="All modules healthy"
+grafana-1  | logger=http.server t=2026-12-04T09:37:14.981865291Z level=info msg="HTTP Server Listen" address=[::]:3000 protocol=http subUrl= socket=
+grafana-1  | logger=plugins.update.checker t=2026-12-04T09:37:15.423674359Z level=info msg="flag evaluation succeeded" flag="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}" details="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}"
+grafana-1  | logger=plugins.update.checker t=2026-12-04T09:37:15.423824436Z level=info msg="Update check succeeded" duration=821.587685ms
+grafana-1  | logger=plugins.update.checker t=2026-12-04T09:37:15.423833186Z level=info msg="flag evaluation succeeded" flag="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}" details="{Value:false EvaluationDetails:{FlagKey:pluginsAutoUpdate FlagType:bool ResolutionDetail:{Variant:default Reason:STATIC ErrorCode: ErrorMessage: FlagMetadata:map[]}}}"
+grafana-1  | logger=grafana.update.checker t=2026-12-04T09:37:15.424571425Z level=info msg="Update check succeeded" duration=817.435734ms
+grafana-1  | logger=search-manifest-watcher t=2026-12-04T09:37:17.74381076Z level=warn msg="manifest watcher: source listed zero manifests" source=discovery
+prometheus-1  | time=2026-12-04T09:36:49.539Z level=INFO source=main.go:1793 msg="updated GOGC" old=100 new=75
+prometheus-1  | time=2026-12-04T09:36:49.540Z level=INFO source=main.go:830 msg="Leaving GOMAXPROCS=4: CPU quota undefined" component=automaxprocs
+prometheus-1  | time=2026-12-04T09:36:49.540Z level=INFO source=memlimit.go:177 msg="GOMEMLIMIT is updated" component=automemlimit package=github.com/KimMachineGun/automemlimit/memlimit GOMEMLIMIT=7490193408 previous=9223372036854775807
+prometheus-1  | time=2026-12-04T09:36:49.540Z level=INFO source=main.go:939 msg="Starting Prometheus Server" mode=server version="(version=3.16.0, branch=HEAD, revision=e2e28adeee2c5883d000fc82aca6008cfbf7e96d)"
+prometheus-1  | time=2026-12-04T09:36:49.540Z level=INFO source=main.go:944 msg="operational information" build_context="(go=go1.27.3, platform=linux/amd64, user=root@880187fc0808, date=20261105-15:13:16, tags=netgo,builtinassets)" host_details="(Linux 7.0.0-38-generic #38~24.04.4-Ubuntu SMP PREEMPT_DYNAMIC Mon Sep 14 16:37:11 UTC 2 x86_64 3de76ff47c0f (none))" fd_limits="(soft=524287, hard=524288)" vm_limits="(soft=unlimited, hard=unlimited)"
+prometheus-1  | time=2026-12-04T09:36:49.774Z level=INFO source=web.go:731 msg="Start listening for connections" component=web address=0.0.0.0:9090
+prometheus-1  | time=2026-12-04T09:36:49.778Z level=INFO source=main.go:1521 msg="Starting TSDB ..."
+prometheus-1  | time=2026-12-04T09:36:49.780Z level=INFO source=tls_config.go:395 msg="Listening on" component=web address=[::]:9090
+prometheus-1  | time=2026-12-04T09:36:49.781Z level=INFO source=tls_config.go:398 msg="TLS is disabled." component=web http2=false address=[::]:9090
+prometheus-1  | time=2026-12-04T09:36:49.788Z level=INFO source=head.go:762 msg="Replaying on-disk memory mappable chunks if any" component=tsdb
+prometheus-1  | time=2026-12-04T09:36:49.791Z level=INFO source=head.go:847 msg="On-disk memory mappable chunks replay completed" component=tsdb duration=2.61928ms
+prometheus-1  | time=2026-12-04T09:36:49.791Z level=INFO source=head.go:855 msg="Replaying WAL, this may take a while" component=tsdb
+prometheus-1  | time=2026-12-04T09:36:49.848Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=0 maxSegment=1 duration=56.687932ms
+prometheus-1  | time=2026-12-04T09:36:49.850Z level=INFO source=head.go:950 msg="WAL segment loaded" component=tsdb segment=1 maxSegment=1 duration=1.001324ms
+prometheus-1  | time=2026-12-04T09:36:49.850Z level=INFO source=head.go:987 msg="WAL replay completed" component=tsdb checkpoint_replay_duration=26.732µs wal_replay_duration=59.211487ms wbl_replay_duration=166ns chunk_snapshot_load_duration=0s mmap_chunk_replay_duration=2.61928ms total_replay_duration=61.882245ms
+prometheus-1  | time=2026-12-04T09:36:49.872Z level=INFO source=main.go:1542 msg="filesystem information" fs_type=EXT4_SUPER_MAGIC
+prometheus-1  | time=2026-12-04T09:36:49.872Z level=INFO source=main.go:1545 msg="TSDB started"
+prometheus-1  | time=2026-12-04T09:36:49.872Z level=INFO source=main.go:1744 msg="Loading configuration file" filename=/etc/prometheus/prometheus.yml
+prometheus-1  | time=2026-12-04T09:36:49.873Z level=INFO source=main.go:1148 msg="TSDB retention updated" duration=15d size=0B percentage=0
+prometheus-1  | time=2026-12-04T09:36:49.874Z level=INFO source=main.go:1786 msg="Completed loading of configuration file" db_storage=40.2µs remote_storage=2.844µs web_handler=839ns query_engine=1.513µs scrape=1.071253ms scrape_sd=65.657µs notify=1.683µs notify_sd=814ns rules=1.925µs tracing=44.948µs filename=/etc/prometheus/prometheus.yml totalDuration=1.730822ms
+prometheus-1  | time=2026-12-04T09:36:49.874Z level=INFO source=main.go:1506 msg="Server is ready to receive web requests."
+prometheus-1  | time=2026-12-04T09:36:49.874Z level=INFO source=manager.go:235 msg="Starting rule manager..." component="rule manager"
+prometheus-1  | time=2026-12-04T09:36:57.551Z level=INFO source=compact.go:689 msg="write block started" component=tsdb mint=1796357160042 maxt=1796364000000 ulid=01M906KZ6FTCJSMJDVC4KDYK34
+prometheus-1  | time=2026-12-04T09:36:57.749Z level=INFO source=compact.go:729 msg="write block completed" component=tsdb mint=1796357160042 maxt=1796364000000 ulid=01M906KZ6FTCJSMJDVC4KDYK34 duration=197.880112ms ooo=false
+prometheus-1  | time=2026-12-04T09:36:57.750Z level=INFO source=head.go:1802 msg="Head GC started" component=tsdb caller=truncateMemory
+prometheus-1  | time=2026-12-04T09:36:57.753Z level=INFO source=head.go:1806 msg="Head GC completed" component=tsdb caller=truncateMemory duration=3.067094ms
+grafana-1     | logger=search-manifest-watcher t=2026-12-04T09:37:17.743834905Z level=warn msg="manifest watcher poll cycle: zero manifests, keeping previous set"
+grafana-1     | logger=search-manifest-watcher t=2026-12-04T09:37:36.918991675Z level=warn msg="manifest watcher: source listed zero manifests" source=discovery
+grafana-1     | logger=search-manifest-watcher t=2026-12-04T09:37:36.919702349Z level=warn msg="manifest watcher poll cycle: zero manifests, keeping previous set"
+grafana-1     | logger=search-manifest-watcher t=2026-12-04T09:38:05.785769752Z level=warn msg="manifest watcher: source listed zero manifests" source=discovery
+grafana-1     | logger=search-manifest-watcher t=2026-12-04T09:38:05.785797747Z level=warn msg="manifest watcher poll cycle: zero manifests, keeping previous set"

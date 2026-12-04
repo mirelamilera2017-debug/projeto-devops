@@ -9,7 +9,7 @@
 ## Integrantes da equipe
 
 - Mirela Santos
-- kellison carneiro
+- Kellison Carneiro
 
 ## Objetivo do projeto
 Criar e executar uma aplicação web containerizada utilizando Docker e Docker Compose.
@@ -24,10 +24,10 @@ Criar e executar uma aplicação web containerizada utilizando Docker e Docker C
 - phpMyAdmin: 8081
 
 ## Subir o ambiente
-docker compose up -d --build
+docker compose -p techsolutions-dev up -d --build
 
 ## Remover o ambiente
-docker compose down
+docker compose -p techsolutions-dev down
 
 
 ## Integração Contínua (CI)
@@ -118,3 +118,51 @@ A candidata foi rejeitada e o rollback automatico
 restaurou a versao 2.0.0.
 
 A producao permaneceu na versao 1.0.0.
+
+## Preparacao do ambiente DEV
+
+Copiar .env.example para .env.
+Criar a pasta secrets com os arquivos mysql_root.txt
+e mysql_user.txt, contendo as credenciais locais.
+Nao publicar esses arquivos no GitHub.
+
+## E4 - Persistencia e recuperacao
+
+- Volume persistente: techsolutions-dev_mysql_data.
+- Variaveis configuradas pelo arquivo .env.
+- Senhas fornecidas por Docker Secrets.
+- Container MySQL removido e recriado.
+- Registro original preservado.
+- Backup exportado pelo phpMyAdmin.
+- Backup importado na tabela pedidos_lab_recuperada.
+- Registros original e recuperado identicos.
+
+## E5 - Monitoramento e diagnostico
+
+- Prometheus: porta 9090.
+- Grafana: porta 3000.
+- Painel de memoria residente do Prometheus.
+- Metrica: process_resident_memory_bytes.
+- Aplicacao HML: HTTP 200.
+- Rota inexistente: HTTP 404.
+- Logs confirmaram que o arquivo solicitado nao existia.
+- Container em execucao, sem reinicializacoes.
+- Memoria da aplicacao no teste: 5,07 MiB.
+
+## E6 - Incidente e recuperacao
+
+A imagem defeituosa 9.9.9 foi publicada no Docker Hub
+e implantada exclusivamente em HML.
+
+Embora o healthcheck tenha sido aprovado, a validacao
+do conteudo rejeitou a candidata.
+
+O rollback automatico recuperou a versao 2.0.0 em HML.
+A producao permaneceu na versao 1.0.0.
+
+## Preservacao dos dados
+
+Nao executar docker compose down -v.
+Nao remover os volumes durante a avaliacao.
+Os backups permanecem armazenados localmente.
+

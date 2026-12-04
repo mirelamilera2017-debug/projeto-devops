@@ -1,0 +1,4 @@
+CONTAINER ID   IMAGE          COMMAND                  CREATED         STATUS                   PORTS                    NAMES
+6b215de0d6aa   218ddf19e5e4   "/docker-entrypoint.…"   2 minutes ago   Up 2 minutes (healthy)   127.0.0.1:8100->80/tcp   projeto-hml-app-1
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS                    PORTS                    NAMES
+975e2a5531f0   117ea5d3ff33   "/docker-entrypoint.…"   35 minutes ago   Up 35 minutes (healthy)   127.0.0.1:8101->80/tcp   projeto-prod-app-1

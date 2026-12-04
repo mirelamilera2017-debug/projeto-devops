@@ -1,0 +1,14 @@
+a5341d6 Documenta deploy por digest e rollback automatico
+b8c51b9 Implementa deploy por digest e rollback automatico
+2706041 Documenta projeto e ambientes de implantacao
+c9b3d7c Adiciona script de teste da imagem Docker
+223e876 Merge pull request #1 from mirelamilera2017-debug/release-2-0
+b28b301 Corrige versao do HTML para 2.0.0
+dca7f15 Atualiza VERSION para 2.0.0
+ba1168a Corrige inicializacao do smoke test HTTP
+de0bb6b Adiciona smoke test HTTP ao pipeline
+6916008 Adiciona controle de versao e testes automatizados
+eba9dc6 Corrige falha no build
+b623c77 Teste de falha no pipeline
+cde2691 Adiciona pipeline de integracao continua
+fe239f7 Cria aplicacao containerizada com Docker Compose

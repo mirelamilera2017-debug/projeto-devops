@@ -1,0 +1,16 @@
+[
+    {
+        "CreatedAt": "2026-12-04T06:43:18-03:00",
+        "Driver": "local",
+        "Labels": {
+            "com.docker.compose.config-hash": "3d80b5af284aba6685c343e51c858476735f5c6a78d40b6d1d7105fd08f8165f",
+            "com.docker.compose.project": "techsolutions-dev",
+            "com.docker.compose.version": "5.6.0",
+            "com.docker.compose.volume": "mysql_data"
+        },
+        "Mountpoint": "/var/lib/docker/volumes/techsolutions-dev_mysql_data/_data",
+        "Name": "techsolutions-dev_mysql_data",
+        "Options": null,
+        "Scope": "local"
+    }
+]

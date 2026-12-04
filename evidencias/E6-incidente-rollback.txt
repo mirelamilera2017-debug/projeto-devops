@@ -1,0 +1,19 @@
+ Image mirelasantos/projeto-devops@sha256:9e752d266cce495e136a170b30f8dfd616148d91a4414e14d0146a6183f0cc7f Pulling 
+ Image mirelasantos/projeto-devops@sha256:9e752d266cce495e136a170b30f8dfd616148d91a4414e14d0146a6183f0cc7f Pulled 
+ Container projeto-hml-app-1 Recreate 
+ Container projeto-hml-app-1 Recreated 
+ Container projeto-hml-app-1 Starting 
+ Container projeto-hml-app-1 Started 
+ Container projeto-hml-app-1 Waiting 
+ Container projeto-hml-app-1 Healthy 
+Candidata rejeitada: 9.9.9
+Iniciando rollback automatico...
+ Image mirelasantos/projeto-devops@sha256:218ddf19e5e4cc326db2cd0a96237452f9042619e4066a3a9be9d9c7d19bcb13 Pulling 
+ Image mirelasantos/projeto-devops@sha256:218ddf19e5e4cc326db2cd0a96237452f9042619e4066a3a9be9d9c7d19bcb13 Pulled 
+ Container projeto-hml-app-1 Recreate 
+ Container projeto-hml-app-1 Recreated 
+ Container projeto-hml-app-1 Starting 
+ Container projeto-hml-app-1 Started 
+ Container projeto-hml-app-1 Waiting 
+ Container projeto-hml-app-1 Healthy 
+Rollback confirmado: 2.0.0
