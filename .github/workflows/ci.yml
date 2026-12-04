@@ -27,3 +27,11 @@ jobs:
 
       - name: Validar Docker Compose
         run: docker compose config -q
+      - name: Executar smoke test HTTP
+        run: |
+          docker run -d --name smoke-test -p 8080:80 aplicacao-devops:test
+          curl --fail --retry 10 --retry-connrefused --retry-delay 2 http://127.0.0.1:8080
+
+      - name: Remover container de teste
+        if: always()
+        run: docker rm -f smoke-test || true
