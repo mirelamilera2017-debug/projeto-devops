@@ -104,3 +104,17 @@ sem afetar o ambiente de homologação.
 
 - HML: versão 2.0.0.
 - PROD: versão 1.0.0 após rollback.
+
+## Deploy por digest e rollback automatico
+
+O script scripts/deploy.sh realiza a implantacao por
+digest SHA256, healthcheck e validacao da versao.
+
+A mesma imagem foi promovida de HML para PROD,
+sem necessidade de reconstruir a imagem.
+
+Foi simulada uma falha de validacao em HML.
+A candidata foi rejeitada e o rollback automatico
+restaurou a versao 2.0.0.
+
+A producao permaneceu na versao 1.0.0.
